@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-google-genai
+langchain-community
+langchain-pinecone
+pinecone-client
+pymupdf
+rank_bm25
+ragas
+python-dotenv
+tiktoken
+pydantic
+pytest
+httpx
